@@ -40,6 +40,9 @@ const VIDEOS = [
   { segmento: "aplicativos", cliente: "TOUT", servico: "Lançamento de aplicativo", ...V("app-tout") },
 
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
+  { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
+  { segmento: "tecnologia", cliente: "Nomadix", servico: "Campanha de Black Friday", ...V("tecnologia-nomadix-black-friday") },
+  { segmento: "tecnologia", cliente: "Nomadix", servico: "Chip digital direto no celular", ...V("tecnologia-nomadix-esim") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
