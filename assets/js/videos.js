@@ -15,6 +15,7 @@ const INSTAGRAM = "kayke.hs";
 const SEGMENTOS = [
   { id: "aplicativos", nome: "Aplicativos" },
   { id: "tecnologia", nome: "Tecnologia" },
+  { id: "marcas",     nome: "Marcas Famosas" },
   { id: "educacao",   nome: "Educação" },
   { id: "agencias",   nome: "Agências" },
   { id: "servicos",   nome: "Serviços Gerais" },
@@ -41,10 +42,12 @@ const VIDEOS = [
   { segmento: "imobiliario", cliente: "Allan Alves", servico: "Financiamento imobiliário", ...V("imobiliario-allan-alves") },
 
   { segmento: "aplicativos", cliente: "TOUT", servico: "Lançamento de aplicativo", ...V("app-tout") },
-  { segmento: "aplicativos", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026 (projeto autoral)", ...V("aplicativos-spotify-wrapped") },
 
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
   { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
+
+  { segmento: "marcas", cliente: "iFood", servico: "Black Friday", ...V("marcas-ifood") },
+  { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
