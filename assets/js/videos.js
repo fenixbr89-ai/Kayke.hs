@@ -13,6 +13,7 @@ const INSTAGRAM = "kayke.hs";
 
 /* Abas, na ordem em que aparecem. A primeira é a que abre por padrão. */
 const SEGMENTOS = [
+  { id: "marcas",     nome: "Marcas Famosas" },
   { id: "aplicativos", nome: "Aplicativos" },
   { id: "tecnologia", nome: "Tecnologia" },
   { id: "educacao",   nome: "Educação" },
@@ -41,10 +42,12 @@ const VIDEOS = [
   { segmento: "imobiliario", cliente: "Allan Alves", servico: "Financiamento imobiliário", ...V("imobiliario-allan-alves") },
 
   { segmento: "aplicativos", cliente: "TOUT", servico: "Lançamento de aplicativo", ...V("app-tout") },
-  { segmento: "aplicativos", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026 (projeto autoral)", ...V("aplicativos-spotify-wrapped") },
 
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
   { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
+
+  { segmento: "marcas", cliente: "iFood", servico: "Black Friday", ...V("marcas-ifood") },
+  { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
