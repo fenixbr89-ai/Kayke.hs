@@ -34,12 +34,17 @@ const VIDEOS = [
   { segmento: "servicos", cliente: "WJ Empilhadeira", servico: "Manutenção de empilhadeiras", ...V("servicos-empilhadeira") },
 
   { segmento: "comercio", cliente: "Drogarias Medclass", servico: "Pedidos pelo WhatsApp", ...V("comercio-medclass") },
+  { segmento: "comercio", cliente: "Real Cestas", servico: "Cestas de Natal", ...V("comercio-real-cestas") },
+  { segmento: "comercio", cliente: "Driver Shopping", servico: "Celulares para motoristas de app", ...V("comercio-driver-shopping-celulares") },
+  { segmento: "comercio", cliente: "Driver Shopping", servico: "Renda extra para motoristas", ...V("comercio-driver-shopping-renda-extra") },
 
   { segmento: "imobiliario", cliente: "Allan Alves", servico: "Financiamento imobiliário", ...V("imobiliario-allan-alves") },
 
   { segmento: "aplicativos", cliente: "TOUT", servico: "Lançamento de aplicativo", ...V("app-tout") },
+  { segmento: "aplicativos", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026 (projeto autoral)", ...V("aplicativos-spotify-wrapped") },
 
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
+  { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
