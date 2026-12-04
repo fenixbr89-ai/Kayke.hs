@@ -13,9 +13,9 @@ const INSTAGRAM = "kayke.hs";
 
 /* Abas, na ordem em que aparecem. A primeira é a que abre por padrão. */
 const SEGMENTOS = [
+  { id: "marcas",     nome: "Marcas Famosas" },
   { id: "aplicativos", nome: "Aplicativos" },
   { id: "tecnologia", nome: "Tecnologia" },
-  { id: "marcas",     nome: "Marcas Famosas" },
   { id: "educacao",   nome: "Educação" },
   { id: "agencias",   nome: "Agências" },
   { id: "servicos",   nome: "Serviços Gerais" },
