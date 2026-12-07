@@ -50,6 +50,7 @@ const VIDEOS = [
   { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
   { segmento: "marcas", cliente: "Nubank", servico: "Conta digital, cartão e Pix", ...V("marcas-nubank") },
   { segmento: "marcas", cliente: "Mercado Pago", servico: "Conta que rende e maquininha", ...V("marcas-mercado-pago") },
+  { segmento: "marcas", cliente: "Meta Muse", servico: "Agente de IA que faz por você", ...V("marcas-meta-muse") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
