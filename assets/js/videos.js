@@ -22,6 +22,7 @@ const SEGMENTOS = [
   { id: "comercio",   nome: "Comércio e Varejo" },
   { id: "imobiliario", nome: "Imobiliário" },
   { id: "fitness",    nome: "Fitness" },
+  { id: "historias",  nome: "Histórias" },
 ];
 
 const V = (arquivo) => ({
@@ -57,4 +58,6 @@ const VIDEOS = [
   { segmento: "agencias", cliente: "RYVO", servico: "Estúdio criativo", ...V("agencias-ryvo") },
 
   { segmento: "fitness", cliente: "Junior Reis", servico: "Consultoria fitness", ...V("fitness-junior-reis") },
+
+  { segmento: "historias", cliente: "Animação Túneis de Cu Chi", servico: "História animada em corte 3D", ...V("historias-tuneis-cu-chi") },
 ];
