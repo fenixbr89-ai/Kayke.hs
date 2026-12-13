@@ -14,6 +14,7 @@ const INSTAGRAM = "kayke.hs";
 /* Abas, na ordem em que aparecem. A primeira é a que abre por padrão. */
 const SEGMENTOS = [
   { id: "marcas",     nome: "Marcas Famosas" },
+  { id: "motion", nome: "Motion com IA" },
   { id: "aplicativos", nome: "Aplicativos" },
   { id: "tecnologia", nome: "Tecnologia" },
   { id: "educacao",   nome: "Educação" },
@@ -47,11 +48,14 @@ const VIDEOS = [
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
   { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
 
+  { segmento: "marcas", cliente: "Apple Music", servico: "Interface em motion", ...V("marcas-apple-music") },
+  { segmento: "marcas", cliente: "Havaianas", servico: "Comercial em motion", ...V("marcas-havaianas") },
   { segmento: "marcas", cliente: "iFood", servico: "Black Friday", ...V("marcas-ifood") },
   { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
   { segmento: "marcas", cliente: "Nubank", servico: "Conta digital, cartão e Pix", ...V("marcas-nubank") },
   { segmento: "marcas", cliente: "Mercado Pago", servico: "Conta que rende e maquininha", ...V("marcas-mercado-pago") },
   { segmento: "marcas", cliente: "Meta Muse", servico: "Agente de IA que faz por você", ...V("marcas-meta-muse") },
+  { segmento: "motion", cliente: "Motion feito com IA", servico: "Vídeo escrito no Claude", ...V("motion-feito-com-ia") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
