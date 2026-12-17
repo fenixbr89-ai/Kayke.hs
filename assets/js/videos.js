@@ -51,6 +51,7 @@ const VIDEOS = [
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
   { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
 
+  { segmento: "marcas", cliente: "Apple Music", servico: "Interface em motion", ...V("marcas-apple-music") },
   { segmento: "marcas", cliente: "Havaianas", servico: "Comercial em motion", ...V("marcas-havaianas") },
   { segmento: "marcas", cliente: "iFood", servico: "Black Friday", ...V("marcas-ifood") },
   { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
