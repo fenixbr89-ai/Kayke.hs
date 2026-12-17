@@ -55,6 +55,7 @@ const VIDEOS = [
   { segmento: "marcas", cliente: "Nubank", servico: "Conta digital, cartão e Pix", ...V("marcas-nubank") },
   { segmento: "marcas", cliente: "Mercado Pago", servico: "Conta que rende e maquininha", ...V("marcas-mercado-pago") },
   { segmento: "marcas", cliente: "Meta Muse", servico: "Agente de IA que faz por você", ...V("marcas-meta-muse") },
+  { segmento: "marcas", cliente: "Google Drive", servico: "Recriação em português de @madebyext", ...V("marcas-google-drive") },
   { segmento: "motion", cliente: "Motion feito com IA", servico: "Vídeo escrito no Claude", ...V("motion-feito-com-ia") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
