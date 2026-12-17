@@ -33,30 +33,35 @@ const V = (arquivo) => ({
 
 const VIDEOS = [
   { segmento: "servicos", cliente: "Juliano Pinturas", servico: "Pintura residencial e predial", ...V("servicos-pintura") },
+  { segmento: "servicos", cliente: "TBM Diesel", servico: "Injeção eletrônica diesel", ...V("servicos-tbm-diesel") },
   { segmento: "servicos", cliente: "WJ Empilhadeira", servico: "Manutenção de empilhadeiras", ...V("servicos-empilhadeira") },
 
   { segmento: "comercio", cliente: "Drogarias Medclass", servico: "Pedidos pelo WhatsApp", ...V("comercio-medclass") },
   { segmento: "comercio", cliente: "Real Cestas", servico: "Cestas de Natal", ...V("comercio-real-cestas") },
+  { segmento: "comercio", cliente: "Real Cestas", servico: "Natal, ainda dá tempo", ...V("comercio-real-cestas-natal") },
   { segmento: "comercio", cliente: "Driver Shopping", servico: "Celulares para motoristas de app", ...V("comercio-driver-shopping-celulares") },
   { segmento: "comercio", cliente: "Driver Shopping", servico: "Renda extra para motoristas", ...V("comercio-driver-shopping-renda-extra") },
 
   { segmento: "imobiliario", cliente: "Allan Alves", servico: "Financiamento imobiliário", ...V("imobiliario-allan-alves") },
 
   { segmento: "aplicativos", cliente: "TOUT", servico: "Lançamento de aplicativo", ...V("app-tout") },
+  { segmento: "aplicativos", cliente: "CoopGo", servico: "App de corrida em Goiás", ...V("app-coopgo") },
   { segmento: "aplicativos", cliente: "Sobra+", servico: "App de controle de gastos", ...V("app-sobra-mais") },
 
   { segmento: "tecnologia", cliente: "Kronic Host", servico: "Hospedagem VPS no Brasil", ...V("tecnologia-kronic-host") },
   { segmento: "tecnologia", cliente: "Nomadix", servico: "eSIM para viagens internacionais", ...V("tecnologia-nomadix") },
 
-  { segmento: "marcas", cliente: "Apple Music", servico: "Interface em motion", ...V("marcas-apple-music") },
   { segmento: "marcas", cliente: "Havaianas", servico: "Comercial em motion", ...V("marcas-havaianas") },
   { segmento: "marcas", cliente: "iFood", servico: "Black Friday", ...V("marcas-ifood") },
   { segmento: "marcas", cliente: "Spotify", servico: "Retrospectiva Wrapped 2026", ...V("marcas-spotify-wrapped") },
   { segmento: "marcas", cliente: "Nubank", servico: "Conta digital, cartão e Pix", ...V("marcas-nubank") },
+  { segmento: "marcas", cliente: "Mercado Livre", servico: "Compras e entregas", ...V("marcas-mercado-livre") },
   { segmento: "marcas", cliente: "Mercado Pago", servico: "Conta que rende e maquininha", ...V("marcas-mercado-pago") },
   { segmento: "marcas", cliente: "Meta Muse", servico: "Agente de IA que faz por você", ...V("marcas-meta-muse") },
-  { segmento: "marcas", cliente: "Google Drive", servico: "Recriação em português de @madebyext", ...V("marcas-google-drive") },
+  { segmento: "marcas", cliente: "Google Drive", servico: "Interface em motion", ...V("marcas-google-drive") },
   { segmento: "motion", cliente: "Motion feito com IA", servico: "Vídeo escrito no Claude", ...V("motion-feito-com-ia") },
+  { segmento: "motion", cliente: "Billie Jean", servico: "Motion com música", ...V("motion-billie-jean") },
+  { segmento: "motion", cliente: "Xerex", servico: "Meme em motion", ...V("motion-xerex") },
 
   { segmento: "educacao", cliente: "Wayfluency", servico: "Curso de inglês online", ...V("educacao-wayfluency") },
 
